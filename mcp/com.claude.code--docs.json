@@ -1,0 +1,14 @@
+{
+  "serverId": "com.claude.code/docs",
+  "date": "2026-12-21",
+  "selfPublished": true,
+  "metadata": {
+    "name": "Claude Code Docs",
+    "description": "Hosted MCP server with full-text search over the Claude Code documentation. No authentication required."
+  },
+  "config": {
+    "type": "streamable-http",
+    "url": "https://code.claude.com/docs/mcp",
+    "serverKey": "claude-code-docs"
+  }
+}
