@@ -1,0 +1,10 @@
+{
+  "serverId": "com.claude.platform/docs",
+  "date": "2026-12-21",
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://platform.claude.com/docs/mcp",
+    "serverKey": "claude-platform-docs"
+  }
+}
